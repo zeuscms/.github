@@ -1,3 +1,13 @@
+<p align="left">
+  <a href="https://iptvcms.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://iptvcms.com/images/brand/iptvcms-logo-light.png">
+      <source media="(prefers-color-scheme: light)" srcset="https://iptvcms.com/images/brand/iptvcms-logo-dark.png">
+      <img alt="IPTV CMS" src="https://iptvcms.com/images/brand/iptvcms-logo-dark.png" height="44">
+    </picture>
+  </a>
+</p>
+
 # IPTV CMS — Open-Source Streaming & Operator Tools
 
 **IPTV CMS** builds **Zeus**, a self-hosted IPTV & OTT middleware platform for operators running on their own Linux infrastructure (Ubuntu 24.04 / 26.04 LTS, PostgreSQL 17, Redis, Nginx, FFmpeg, OvenMediaEngine, and MediaMTX).
