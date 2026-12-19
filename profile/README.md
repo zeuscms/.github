@@ -33,6 +33,7 @@ This organization hosts our open-source engineering tools, billing integrations,
 - **Device & Protocol Compatibility Matrix:** [iptvcms.com/compatibility](https://iptvcms.com/compatibility)
 - **Documentation:** [iptvcms.com/docs](https://iptvcms.com/docs)
 - **Release Notes:** [iptvcms.com/changelog](https://iptvcms.com/changelog)
+- **YouTube (Benchmarks & Walkthroughs):** [@iptvcms](https://www.youtube.com/@iptvcms)
 - **Machine-Readable Index:** [iptvcms.com/llms.txt](https://iptvcms.com/llms.txt)
 
 > **Software only:** IPTV CMS builds and licenses infrastructure software. We do not sell or host channels, streams, VOD libraries, or EPG feeds.
